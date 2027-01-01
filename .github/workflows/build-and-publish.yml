@@ -23,7 +23,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Install Flatpak and Flatpak Builder
         run: |
@@ -68,7 +68,7 @@ jobs:
           fi
 
       - name: Upload Flatpak repo as artifact for Pages
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: repo
 
